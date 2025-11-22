@@ -1,0 +1,1 @@
+print('Selamat Pagi, Muhammad Rizky Ramadhani\n\nSelamat Siang, Muhammad Rizky Ramadhani\n\nSelamat Malam, Muhammad Rizky Ramadhani')
